@@ -1,0 +1,57 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 08:47:40 on Nov 29,2025
+qrun ../tb/tb_dynamic_sortmethod.sv 
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 08:47:40 on Nov 29,2025
+vlog ../tb/tb_dynamic_sortmethod.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=2 
+-- Compiling module test
+
+Top level modules:
+	test
+End time: 08:47:40 on Nov 29,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 08:47:40 on Nov 29,2025
+vopt -findtoplevels /home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_1/sim/work+2+ -work ./work -statslog qrun.out/stats_log -csession=incr -o qrun_opt_1 -csessionid=3 
+
+Top level modules:
+	test
+
+Analyzing design...
+-- Loading module test
+Optimizing 1 design-unit (inlining 0/1 module instances):
+-- Optimizing module test(fast)
+Optimized design name is qrun_opt_1
+End time: 08:47:40 on Nov 29,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+# vsim -lib ./work -c -do "run -all; quit -f" -statslog qrun.out/stats_log qrun_opt_1 -appendlog -l qrun.log 
+# Start time: 08:47:40 on Nov 29,2025
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.test(fast)
+# run -all
+# The array before sorting 72 43 47 66 29 51 1 29 35 1
+# The array after sorting 1 1 29 29 35 43 47 51 66 72
+#  quit -f
+# End time: 08:47:40 on Nov 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+End time: 08:47:41 on Nov 29,2025, Elapsed time: 0:00:01
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   0
+    vopt: Errors:   0, Warnings:   0
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   0

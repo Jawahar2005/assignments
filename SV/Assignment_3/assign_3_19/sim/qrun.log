@@ -1,0 +1,33 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 13:16:01 on Dec 15,2025
+qrun ../tb/testbench.sv 
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 13:16:01 on Dec 15,2025
+vlog ../tb/testbench.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=0 
+-- Compiling package testbench_sv_unit
+-- Compiling module test
+
+Top level modules:
+	test
+End time: 13:16:01 on Dec 15,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 13:16:01 on Dec 15,2025
+vopt -findtoplevels /home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_3/assign_3_19/sim/work+0+ -work ./work -statslog qrun.out/stats_log -csession=incr -o qrun_opt -csessionid=1 
+
+Top level modules:
+	test
+
+Analyzing design...
+-- Loading module test
+** Error (suppressible): ../tb/testbench.sv(14): (vopt-7063) Failed to find 'a2' in hierarchical name 'a2.i'.
+        Region: test
+Optimization failed
+End time: 13:16:01 on Dec 15,2025, Elapsed time: 0:00:00
+Errors: 1, Warnings: 0
+End time: 13:16:01 on Dec 15,2025, Elapsed time: 0:00:00
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   0
+    vopt: Errors:   1, Warnings:   0
+  Totals: Errors:   1, Warnings:   0

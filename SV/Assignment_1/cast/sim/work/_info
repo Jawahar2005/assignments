@@ -1,0 +1,49 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2024.1_2 2024.03, Mar 28 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_1/cast/sim
+Tqrun_opt
+Z2 !s110 1764387163
+Vh0iPjh?m<eO@5?j4;8?H73
+04 3 4 work top fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-work ./work
+Z3 tCvgOpt 0
+nqrun_opt
+OL;O;2024.1_2;79
+vtop
+2../tb/casting.sv
+DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+R2
+!i10b 1
+!s100 ]^[Ba_4HBkQ^S`B@?W37N1
+I2EF]:;55cTZ_O;00GC[7I1
+S1
+R1
+w1764387139
+8../tb/casting.sv
+F../tb/casting.sv
+!i122 0
+L0 1 11
+VDg1SIo80bB@j0V0VzS_@n1
+OL;L;2024.1_2;79
+r1
+!s85 0
+31
+!s108 1764387163.000000
+!s107 ../tb/casting.sv|
+!s90 ../tb/casting.sv|-work|./work|-statslog|qrun.out/stats_log|-writesessionid|+qrun.out/top_dus|-csession=incr|-csessionid=0|
+!i113 0
+o-work ./work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3

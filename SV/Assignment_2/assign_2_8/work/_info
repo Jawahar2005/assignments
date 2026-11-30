@@ -1,0 +1,124 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2024.1_2 2024.03, Mar 28 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_2/assign_2_8
+vdff
+Z2 2test.sv
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1764403144
+!i10b 1
+!s100 T<8Lh6>fQdCSH]3cjUEKG2
+IQ?a>G=glhKcaPE8VXE@MC1
+S1
+R1
+Z5 w1764403136
+Z6 8test.sv
+Z7 Ftest.sv
+!i122 0
+L0 107 20
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2024.1_2;79
+r1
+!s85 0
+31
+Z10 !s108 1764403144.000000
+Z11 !s107 test.sv|
+Z12 !s90 test.sv|-work|./work|-statslog|qrun.out/stats_log|-writesessionid|+qrun.out/top_dus|-csession=incr|-csessionid=0|
+!i113 0
+Z13 o-work ./work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 tCvgOpt 0
+Ydff_if
+R2
+R3
+R4
+!i10b 1
+!s100 zQ:=[Q`fnY[K79aR=j`Po1
+Im@C^WeQ8zL8Em<UEgb@kQ2
+S1
+R1
+R5
+R6
+R7
+!i122 0
+L0 3 0
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Tqrun_opt
+R4
+VR`58z:3f=lUaF3RM5?3mU2
+04 3 4 work top fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-work ./work
+R14
+nqrun_opt
+OL;O;2024.1_2;79
+vtestcase
+R2
+R3
+R4
+!i10b 1
+!s100 jT`Sk2AdI43J74bGPo8k41
+IT0>O:nk=]abERnkaePz9V0
+S1
+R1
+R5
+R6
+R7
+!i122 0
+L0 77 15
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+vtop
+R2
+R3
+R4
+!i10b 1
+!s100 DR]OE5j`h5_;>hL^J48``0
+IcI>mnD25>B?o=hj20VKhE2
+S1
+R1
+R5
+R6
+R7
+!i122 0
+L0 94 12
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14

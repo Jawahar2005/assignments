@@ -1,0 +1,9 @@
+- Entry: 1
+  Time: Mon Dec 15 13:13:27 2025
+  Command: /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/bin/../linux_x86_64/qverilog ../tb/testbench.sv 
+- Entry: 2
+  Time: Mon Dec 15 13:14:24 2025
+  Command: /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/bin/../linux_x86_64/qverilog ../tb/testbench.sv 
+- Entry: 3
+  Time: Mon Dec 15 13:16:01 2025
+  Command: /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/bin/../linux_x86_64/qverilog ../tb/testbench.sv 

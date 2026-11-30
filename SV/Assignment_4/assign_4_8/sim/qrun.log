@@ -1,0 +1,62 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 21:37:44 on Dec 15,2025
+qrun ../tb/testbench.sv 
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 21:37:44 on Dec 15,2025
+vlog ../tb/testbench.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=0 
+-- Compiling package testbench_sv_unit
+** Warning: ../tb/testbench.sv(2): (vlog-13335) Non-LRM compliant 'real' type for rand variable 'arr' may require 'svrnm' license feature during simulation.
+-- Compiling module test
+
+Top level modules:
+	test
+End time: 21:37:44 on Dec 15,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 1
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 21:37:44 on Dec 15,2025
+vopt -findtoplevels /home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_4/assign_4_8/sim/work+0+ -work ./work -statslog qrun.out/stats_log -csession=incr -o qrun_opt -csessionid=1 
+
+Top level modules:
+	test
+
+Analyzing design...
+-- Loading module test
+Optimizing 2 design-units (inlining 0/1 module instances):
+-- Optimizing package testbench_sv_unit(fast)
+** Warning: ../tb/testbench.sv(2): (vopt-13335) Non-LRM compliant 'real' type for rand variable 'arr' may require 'svrnm' license feature during simulation.
+** Warning: ../tb/testbench.sv(7): (vopt-13337) Non-LRM compliant 'real' type expression in random constraint may require 'svrnm' license feature during simulation.
+-- Optimizing module test(fast)
+Optimized design name is qrun_opt
+End time: 21:37:44 on Dec 15,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 2
+# vsim -lib ./work -c -do "run -all; quit -f" -statslog qrun.out/stats_log qrun_opt -appendlog -l qrun.log 
+# Start time: 21:37:45 on Dec 15,2025
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.testbench_sv_unit(fast)
+# Loading work.test(fast)
+# run -all
+# '{1.44516, 1.35688, 2.65533, 1.84272, 1.53261, 1.64716, 1.89498, 1.5599, 1.73767, 2.57553}
+#  quit -f
+# End time: 21:37:45 on Dec 15,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+End time: 21:37:45 on Dec 15,2025, Elapsed time: 0:00:01
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   1
+    vopt: Errors:   0, Warnings:   2
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   3

@@ -1,0 +1,29 @@
+# Current time Mon Dec 15 13:03:44 2025
+# Program = vsim
+# Id = "2024.1_2"
+# Version = "2024.03"
+# Date = "Mar 28 2024"
+# Platform = "linux_x86_64"
+# Signature = b0114d27668bb0ff65589961abbeb55c
+# 0    0x00007fefdc334c67: '../tb/testbench.sv:28'
+# 1    0x0000000003375432: '<unknown (@0x3375432)>'
+# 2    0x00000000004d8f90: '<unknown (@0x4d8f90)>'
+# 3    0x0000000000775f93: '<unknown (@0x775f93)>'
+# 4    0x0000000000cf85dd: '<unknown (@0xcf85dd)>'
+# 5    0x0000000000cfda40: '<unknown (@0xcfda40)>'
+# 6    0x0000000000cff3be: '<unknown (@0xcff3be)>'
+# 7    0x0000000000ffc4bd: '<unknown (@0xffc4bd)>'
+# 8    0x000000000385ffed: '<unknown (@0x385ffed)>'
+# 9    0x0000000003864446: '<unknown (@0x3864446)>'
+# 10   0x0000000003865b31: '<unknown (@0x3865b31)>'
+# 11   0x0000000003865e96: '<unknown (@0x3865e96)>'
+# 12   0x00000000012a3da9: '<unknown (@0x12a3da9)>'
+# 13   0x0000000003905d9f: '<unknown (@0x3905d9f)>'
+# 14   0x0000000003959917: '<unknown (@0x3959917)>'
+# 15   0x000000000391c807: '<unknown (@0x391c807)>'
+# 16   0x000000000391cae9: '<unknown (@0x391cae9)>'
+# 17   0x00000000036bb9bd: '<unknown (@0x36bb9bd)>'
+# 18   0x0000000000cbeeb4: '<unknown (@0xcbeeb4)>'
+# End of Stack Trace
+
+

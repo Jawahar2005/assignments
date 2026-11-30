@@ -1,0 +1,6 @@
+- Entry: 1
+  Time: Sat Nov 29 08:56:06 2025
+  Command: /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/bin/../linux_x86_64/qverilog ../tb/queue_insert.sv 
+- Entry: 2
+  Time: Sat Nov 29 08:57:26 2025
+  Command: /home/cad/eda/MENTORGRAPHICS/Questasim/questasim/bin/../linux_x86_64/qverilog ../tb/queue_insert.sv 

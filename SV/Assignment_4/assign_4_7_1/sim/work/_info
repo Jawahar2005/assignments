@@ -1,0 +1,78 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_4/assign_4_7_1/sim
+Tqrun_opt
+Z2 !s110 1765814263
+V>58mTcHA=<GhPVc9bm2>32
+04 4 4 work test fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-work ./work
+Z3 tCvgOpt 0
+nqrun_opt
+OL;O;2024.1_2;79
+vtest
+Z4 2../tb/testbench.sv
+Z5 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+DXx4 work 17 testbench_sv_unit 0 22 BVz:PDa4CRV:;[ZC^>AQV2
+R2
+VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 0]^GobX88QC:cjdC1HL`Y0
+Ice7a65N6JLNcA`PUGblJe3
+!s105 testbench_sv_unit
+S1
+R1
+Z6 w1765814254
+Z7 8../tb/testbench.sv
+Z8 F../tb/testbench.sv
+!i122 2
+L0 23 6
+Z9 OL;L;2024.1_2;79
+31
+Z10 !s108 1765814263.000000
+Z11 !s107 ../tb/testbench.sv|
+Z12 !s90 ../tb/testbench.sv|-work|./work|-statslog|qrun.out/stats_log|-writesessionid|+qrun.out/top_dus|-csession=incr|-csessionid=0|
+!i113 0
+Z13 o-work ./work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R3
+Xtestbench_sv_unit
+R4
+R5
+R2
+VBVz:PDa4CRV:;[ZC^>AQV2
+r1
+!s85 0
+!i10b 1
+!s100 =zGfcNH`mP4?G?o<AzgfM2
+IBVz:PDa4CRV:;[ZC^>AQV2
+!i103 1
+S1
+R1
+R6
+R7
+R8
+!i122 2
+L0 1 0
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R3

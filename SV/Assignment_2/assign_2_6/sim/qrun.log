@@ -1,0 +1,80 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 10:17:00 on Nov 29,2025
+qrun ../tb/test.sv 
+Creating library './work'.
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 10:17:00 on Nov 29,2025
+vlog ../tb/test.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=0 
+-- Compiling package test_sv_unit
+-- Compiling module test
+** Warning: ../tb/test.sv(29): (vlog-2240) Treating stand-alone use of function 'check_refer' as an implicit VOID cast.
+** Warning: ../tb/test.sv(30): (vlog-2240) Treating stand-alone use of function 'check_val' as an implicit VOID cast.
+
+Top level modules:
+	test
+End time: 10:17:00 on Nov 29,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 2
+QuestaSim-64 vopt 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 10:17:00 on Nov 29,2025
+vopt -findtoplevels /home2/CIT_CHENNAI/JawaharS/ASSIGNMENTS/SV/Assignment_2/assign_2_6/sim/work+0+ -work ./work -statslog qrun.out/stats_log -csession=incr -o qrun_opt -csessionid=1 
+
+Top level modules:
+	test
+
+Analyzing design...
+-- Loading module test
+Optimizing 2 design-units (inlining 0/1 module instances):
+-- Optimizing package test_sv_unit(fast)
+** Warning: ../tb/test.sv(6): (vopt-2250) Function "check_refer" has no return value assignment.
+** Warning: ../tb/test.sv(13): (vopt-2250) Function "check_val" has no return value assignment.
+-- Optimizing module test(fast)
+** Warning: ../tb/test.sv(29): (vopt-2240) Treating stand-alone use of function 'check_refer' as an implicit VOID cast.
+** Warning: ../tb/test.sv(30): (vopt-2240) Treating stand-alone use of function 'check_val' as an implicit VOID cast.
+Optimized design name is qrun_opt
+End time: 10:17:00 on Nov 29,2025, Elapsed time: 0:00:00
+Errors: 0, Warnings: 4
+# vsim -lib ./work -c -do "run -all; quit -f" -statslog qrun.out/stats_log qrun_opt -appendlog -l qrun.log 
+# Start time: 10:17:00 on Nov 29,2025
+# //  Questa Sim-64
+# //  Version 2024.1_2 linux_x86_64 Mar 28 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading sv_std.std
+# Loading work.test_sv_unit(fast)
+# Loading work.test(fast)
+# run -all
+# 
+# -----------------------PASS BY REFERENCE-----------------------
+# 
+# Initial Value of REFR =           2
+# Value of REFR after incrementing =           3
+# 
+# -----------------------PASS BY VALUE---------------------------
+# 
+# Initial Value of VAL =           2
+# Value of VAL after incrementing =           3
+# 
+# -----------------------In MEMORY-------------------------------
+# 
+# Value of REFR after incrementing =           3
+# Value of VAL after incrementing  =           2
+#  quit -f
+# End time: 10:17:00 on Nov 29,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+End time: 10:17:01 on Nov 29,2025, Elapsed time: 0:00:01
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   0, Warnings:   2
+    vopt: Errors:   0, Warnings:   4
+    vsim: Errors:   0, Warnings:   0
+  Totals: Errors:   0, Warnings:   6

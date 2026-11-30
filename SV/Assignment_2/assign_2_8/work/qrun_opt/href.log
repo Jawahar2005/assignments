@@ -1,0 +1,8 @@
+BEGIN 3:dff_if:fast__1:work
+    d1 :  1:dff:fast:work
+    d0 :  1:dff:fast:work
+    q :  1:dff:fast:work
+    rst :  1:dff:fast:work
+    sel :  1:dff:fast:work
+    clk :  1:dff:fast:work
+END 

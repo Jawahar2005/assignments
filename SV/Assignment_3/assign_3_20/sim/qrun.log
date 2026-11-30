@@ -1,0 +1,17 @@
+QuestaSim-64 qrun 2024.1_2 Utility 2024.03 Mar 28 2024
+Start time: 13:27:59 on Dec 15,2025
+qrun ../tb/testbench.sv 
+QuestaSim-64 vlog 2024.1_2 Compiler 2024.03 Mar 28 2024
+Start time: 13:27:59 on Dec 15,2025
+vlog ../tb/testbench.sv -work ./work -statslog qrun.out/stats_log -writesessionid "+qrun.out/top_dus" -csession=incr -csessionid=0 
+-- Compiling package testbench_sv_unit
+** Error: ../tb/testbench.sv(3): (vlog-13113) Pure Virtual method 'disp' can exist only in abstract class.
+** Error: ../tb/testbench.sv(8): Virtual method 'disp' has more arguments than the method in class 'AB' or a return type mismatch
+-- Compiling module test
+End time: 13:27:59 on Dec 15,2025, Elapsed time: 0:00:00
+Errors: 2, Warnings: 0
+End time: 13:27:59 on Dec 15,2025, Elapsed time: 0:00:00
+*** Summary *********************************************
+    qrun: Errors:   0, Warnings:   0
+    vlog: Errors:   2, Warnings:   0
+  Totals: Errors:   2, Warnings:   0
